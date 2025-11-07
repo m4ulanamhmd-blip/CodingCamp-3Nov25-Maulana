@@ -1,0 +1,209 @@
+/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* === HEADER === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  color: white;
+  padding: 15px 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* === NAVIGATION === */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: 0.3s;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #f97316; 
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* === MAIN === */
+main {
+  padding: 40px;
+  min-height: 80vh;
+  background-color: #f8fafc;
+}
+
+/* === HOME SECTION === */
+#home {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5), 
+      rgba(0, 0, 0, 0.2)
+    ),
+    url("../images/bghome.png") center/cover no-repeat;
+}
+
+#welcome-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* === SECTION UMUM === */
+section {
+  margin-top: 80px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* === GAMBAR === */
+section img {
+  max-width: 90%;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* === PORTOFOLIO === */
+#portfolio .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* === FORM MESSAGE US === */
+form {
+  width: 90%;
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #f97316;
+}
+
+form button {
+  background-color: #f97316;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #ea580c;
+}
+
+/* === HASIL PESAN === */
+#result {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 10px;
+  padding: 15px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Animasi hasil pesan */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* === RESPONSIVE DESIGN === */
+#menu-btn {
+  display: none;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    background-color: #1e293b;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  #menu-btn {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+  }
+
+  #welcome-text {
+    font-size: 1.5rem;
+    padding: 0 10px;
+  }
+}

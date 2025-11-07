@@ -1,32 +1,158 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="CSS/style.css">
-</head>
-<body>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Portofolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="CSS/style.css" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 100px;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+      }
+    </style>
+  </head>
+
+  <body class="font-sans">
+    <!-- HEADER -->
+    <header class="bg-gray-800 text-white flex justify-between items-center p-4">
+     
+
+      <nav id="nav-menu" class="hidden md:flex gap-4">
+        <a class="border rounded p-2 hover:bg-gray-700" href="#home">Home</a>
+        <a class="border rounded p-2 hover:bg-gray-700" href="#profile">Profil</a>
+        <a class="border rounded p-2 hover:bg-gray-700" href="#portfolio">Portofolio</a>
+        <a class="border rounded p-2 hover:bg-gray-700" href="#contact">Message Us</a>
+      </nav>
+
+      <!-- Tombol menu (untuk mobile) -->
+      <button id="menu-btn" class="md:hidden text-white text-2xl">&#9776;</button>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HOME -->
+      <section
+        id="home"
+        class="w-screen h-screen bg-cover bg-center text-white flex flex-col justify-center items-center text-center"
+        style="background-image: url('images/bghome.png')"
+      >
+        <h1 id="welcome-text" class="text-4xl font-bold">Welcome To Our Website!</h1>
+        <p class="mt-4 text-gray-200 max-w-xl mx-auto leading-relaxed">
+          Halo, selamat datang di website saya! Saya baru mulai menekuni dunia desain dan pengembangan web.
+          Di sini, saya ingin berbagi hasil belajar, proyek sederhana, dan eksperimen saya dalam menciptakan tampilan yang menarik serta fungsional.
+          Semoga setiap karya yang saya buat bisa menjadi langkah kecil menuju sesuatu yang lebih besar.
+          Silakan jelajahi dan beri masukan jika berkenan!
+        </p>
+        <img
+          src="img/team.jpg"
+          alt="Tim Kami"
+          class="mt-6 mx-auto rounded-2xl shadow-lg w-3/4 md:w-1/2"
+        />
+      </section>
+
+     <!-- PROFIL -->
+<section id="profile" class="mt-20 px-6">
+  <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
     
-<!--Header-->
-<header>
-     <!--logo-->
+    <!-- FOTO PROFIL -->
+    <div class="flex justify-center md:justify-start">
+      <img 
+        src="images/profil.jpeg" 
+        alt="Foto Maulana" 
+        class="rounded-2xl shadow-lg w-64 h-64 object-cover"
+      />
+    </div>
 
+    <!-- TEKS PROFIL -->
+    <div class="text-center md:text-left">
+      <h2 class="text-2xl font-bold mb-4">Tentang Saya</h2>
+      <p class="text-gray-600 leading-relaxed">
+        Halo! Saya <strong>Maulana</strong>, seseorang yang memiliki ketertarikan besar di bidang 
+        <strong>desain</strong> dan <strong>pengembangan web</strong>. Saya mulai belajar membuat website karena tertarik bagaimana tampilan visual dan teknologi dapat berpadu 
+        untuk menciptakan pengalaman pengguna yang menarik dan nyaman.
+        <br /><br />
+        Saya senang bereksperimen dengan ide baru, mencoba berbagai gaya desain, dan terus mengasah kemampuan di bidang front-end development.
+        Setiap proyek bagi saya adalah kesempatan untuk belajar, tumbuh, dan berinovasi.
+      </p>
 
-     <!--Navigation bar-->
-       
-        
+      <!-- SOSIAL MEDIA -->
+      <div class="flex justify-center md:justify-start items-center mt-6 space-x-4 text-2xl">
+        <a
+          href="mailto:fathirm082@gmail.com"
+          target="_blank"
+          class="text-gray-700 hover:text-blue-500 transition"
+        >
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a
+          href="https://github.com/m4ulanamhmd-blip"
+          target="_blank"
+          class="text-gray-700 hover:text-gray-900 transition"
+        >
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
 
+  </div>
+</section>
 
-</header>
+      <!-- PORTOFOLIO -->
+      <section id="portfolio" class="mt-20 px-6">
+        <h2 class="text-center text-2xl font-bold mb-6">Portofolio</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <img src="img/project1.jpg" alt="Project 1" class="rounded-lg shadow-lg" />
+          <img src="img/project2.jpg" alt="Project 2" class="rounded-lg shadow-lg" />
+          <img src="img/project3.jpg" alt="Project 3" class="rounded-lg shadow-lg" />
+        </div>
+      </section>
 
-<!-- Main Control -->
- <main></main>
+      <!-- MESSAGE US -->
+      <section id="contact" class="mt-20 px-6 pb-10">
+        <h2 class="text-center text-2xl font-bold mb-4">Message Us</h2>
 
-<!-- footer -->>
- <footer></footer> 
+        <form id="contactForm" class="flex flex-col gap-4 max-w-md mx-auto">
+          <input id="name" type="text" placeholder="Nama" class="border rounded p-2" />
+          <input id="email" type="email" placeholder="Email" class="border rounded p-2" />
+          <input id="phone" type="text" placeholder="Nomor Telepon" class="border rounded p-2" />
+          <textarea id="messageText" placeholder="Pesan" class="border rounded p-2"></textarea>
+          <button
+            type="submit"
+            class="bg-blue-600 text-white rounded p-2 hover:bg-blue-700 transition"
+          >
+            Kirim
+          </button>
+        </form>
 
+        <div id="result" class="mt-6 text-center text-gray-700"></div>
+      </section>
+    </main>
 
-     <script src="JS/script.js"></script>
-</body>
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-white text-center p-4 mt-10">
+      <p>© 2025 - Dibuat oleh Maulana</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="JS/script.js"></script>
+  </body>
 </html>
